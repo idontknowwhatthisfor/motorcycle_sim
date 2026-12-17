@@ -1,0 +1,18 @@
+# Build output
+/motorcycle_sim
+*.o
+*.d
+*.dSYM/
+
+# Screenshots from --screenshot, saved in the project root (docs/*.png stays tracked)
+/*.png
+
+# Editors and tooling
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+*.swp
+
+# macOS
+.DS_Store
